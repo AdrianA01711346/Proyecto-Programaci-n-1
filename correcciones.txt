@@ -1,0 +1,10 @@
+Asunto: Solicitud de reevaluación - Avance 1 y Avance 2 - Tracker de Hábitos
+
+Estimado profesor:
+
+Le pido que, cuando le sea posible,
+reevalúe el Avance 1 y el Avance 2 con estas correcciones ya aplicadas.
+Los archivos actualizados son README.md y proyecto_habitos.py.
+
+Quedo atento a sus comentarios y a cualquier otra corrección que
+considere necesaria.
