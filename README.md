@@ -1,43 +1,95 @@
-# Proyecto-Programaci-n-1
-Semstre Agosto - Diciembre 2026
+# Proyecto Programación 1
+
+Semestre Agosto - Diciembre 2026
 
 ## Tracker de Hábitos
-**Mi aplicación trackeadora de habitos busca ser una alternativa para las personas para tener un seguimiento de cerca sobre los diferentes habitos saludables que siguen en su vida. En la actualidad, el estilo de vida "healthy" y "fit" viven en una fuerte tendencia la cuál impulsa a miles de personas a mejorar sus costumbres por lo que tenemos que ofrecerle a las personas alternativas accesibles y cómodas para tener un seguimiento de su rutina.
-Esto es importante debido a que la salud es el pilar fundamental para que el cuerpo humano sea capaz de responder a las necesidades del día a día correctamente y con un buen desempeño. Al enfrentar deficiencias en esta, se le interpone una exigencia mayor al cuerpo las cuales a largo plaso son perjudiciales y van presentando consecuencias silenciosas que no muestran signos aparentes hasta que se convierten en un problema real.**
+
+Mi aplicación rastreadora de hábitos busca ser una alternativa para
+las personas que quieren tener un seguimiento de cerca de los
+diferentes hábitos saludables que siguen en su vida. En la actualidad,
+el estilo de vida "healthy" y "fit" vive una fuerte tendencia que
+impulsa a miles de personas a mejorar sus costumbres, por lo que
+tenemos que ofrecerles alternativas accesibles y cómodas para tener
+un seguimiento de su rutina.
+
+Esto es importante debido a que la salud es el pilar fundamental
+para que el cuerpo humano sea capaz de responder a las necesidades
+del día a día correctamente y con un buen desempeño. Al enfrentar
+deficiencias en esta, se le interpone una exigencia mayor al cuerpo,
+las cuales a largo plazo son perjudiciales y van presentando
+consecuencias silenciosas que no muestran signos aparentes hasta
+que se convierten en un problema real.
 
 ## Contexto
-**En este proyecto, se busca atacar a un público joven que busca ser conciente del estilo de vida que sobrelleva mediante una aplicación la cuál te permite obtener "rachas" al acumular dias realizando ciertas practicas saludables. Este sistema de rachas es muy popular encontrarlo en aplicaciones de tipo red social las cuales indican cuantos dias continuos una persona a logrado sostener una practica, en este caso, el software te dara a escoger diferentes hábitos como dormir 8 horas, hacer ejercicio, en los cuáles podrás llevar tu progreso de cerca.
-Al iniciar sesión en la aplicación, esta te dara la bienvenida con la lista de hábitos que puedes escoger para empezar a llevar tu registro, al seleccionar tus opciones preferidas te pedira indicarle las especificaciones de tiempo y diás a la semana con las que quieres cumplir dentro de un varemo segun que hábito ( dormir 7-8 horas 5 veces a la semana, hacer ejercicio 2 horas 4 veces a la semana,etc), una vez registrado, se creara tu propio perfil el cual, de manera gráfica con barras de progresión, te mostrara tu avance logrado a lo largo del tiempo. Por medio de un sistema de rangos podras ir subiendo de categoría, mientras más días acumules, las barras se iran llenando hasta lograr cierta cantidad de días indicados y pasaras a ser parte la categoría siguiente y así repetidamente. Esto para que el usuario pueda sentir y observar su progreso y encontrar una motivación en continuar con un mejor estilo de vida y no perder ese progreso logrado.**
-**Para verificar que el usuario realmente esta cumpliendo con lo asignado, se buscará utilizar diferentes metodos de comprobacion entre los cuales se considera un sistema en el que el usuario tendra que empezar una cuenta atrás dentro de la aplicación la cuál te marque como cumplido el objetivo hasta llegar a 0, este frenando cada que se detecte una acción no relacionada con el objetivo, un sistema de detección de movimiento del dispositivo, limitación de espacio para realizar un hábito, entre mas.**
-Ej- 
- - Si empiezas tu sesión de ejercicio de 2 horas, la cuenta atrás frenara al momento de cambiar de app o salir de un espacio delimitado por el usuario indicado como "zona de ejercicio".
- - Si comienzas tu tiempo de dormir 8 horas, la cuenta atras frenara al detectar movimiento del dispositivo
+
+En este proyecto, se busca atacar a un público joven que quiere
+ser consciente del estilo de vida que sobrelleva, mediante una
+aplicación que te permite obtener "rachas" al acumular días
+realizando ciertas prácticas saludables. Este sistema de rachas
+es muy popular en aplicaciones de tipo red social, las cuales
+indican cuántos días continuos una persona ha logrado sostener
+una práctica. En este caso, el software te dará a escoger entre
+dormir 8 horas y hacer ejercicio, en los cuales podrás llevar
+tu progreso de cerca.
+
+Al iniciar sesión en la aplicación, esta te dará la bienvenida
+con tu nombre y tu código de usuario, y te mostrará el menú
+principal con los dos hábitos. Al seleccionar una opción, la
+aplicación iniciará un contador dentro de la misma aplicación
+que te marcará como cumplido el objetivo al completarse.
+Por medio de un sistema de rangos podrás ir subiendo de
+categoría: mientras más días acumules, pasarás a la categoría
+siguiente y así repetidamente. Esto es para que el usuario
+pueda sentir y observar su progreso y encontrar una motivación
+en continuar con un mejor estilo de vida y no perder ese
+progreso logrado.
 
 ## Algoritmo
-**Entradas**
 
- - horas_habito1 - numero decimal (minutos)
- - dias_semana1 - numero entero (dias)
+### Entradas
 
-**Proceso**
+- `nombre_usuario` - cadena de texto
+- `opcion` - número entero (1 a 5)
+- `minutos_meta` - número entero (45 a 120, solo para ejercicio)
+- `nota` y `palabra_buscar` - cadenas de texto
 
- 1. INICIO
- 2. ASIGNAR tiempo por usuario a "horas_habito1"
- 3. GUARDAR "horas_habito1"
- 4. ASIGNAR dias por usuario a "dias_semana1!
- 5. GUARDAR "dias_semana1"
- 6. INICIAR hábito
- 7. SI "contador" es igual a 0
- 8. ENTONCES acabar hábito 
- 9. SUMAR 1 a "racha1"
- 10. MOSTRAR "racha1"
- 11. FIN
+### Proceso principal
 
-**Salidas**
+1. INICIO
+2. PEDIR `nombre_usuario`, crear su código y cargar o crear
+   su sesión desde el archivo
+3. MOSTRAR el menú principal y LEER `opcion`
+4. SEGÚN `opcion`: 1 dormir, 2 ejercicio con `minutos_meta`
+   entre 45 y 120, 3 mostrar la matriz y las notas,
+   4 mostrar las rachas y buscar una palabra en las notas,
+   5 guardar la sesión y salir
+5. SI `opcion` no es de 1 a 5, MOSTRAR "Opción inválida"
+   y volver al menú
+6. VOLVER al paso 3 mientras no se elija salir
+7. FIN
 
- - racha1 - numero entero
- 
- .............................
- - AVANCE 2
- - proyecto_habitos.py
+### Proceso de un hábito
 
+1. INICIO
+2. ASIGNAR la meta a `contador_restante`, 8 para dormir
+   o `minutos_meta` para ejercicio, y 0 a `contador_progreso`
+3. MIENTRAS `contador_restante` sea mayor que 0: esperar
+   1 unidad de tiempo, SUMAR 1 a `contador_progreso`,
+   RESTAR 1 a `contador_restante` y MOSTRAR el progreso
+4. SI `contador_restante` es igual a 0
+    4.1 ENTONCES acabar el hábito: SUMAR 1 a la racha,
+        agregar la fila a la matriz, CALCULAR el rango,
+        pedir la nota, GUARDAR la sesión y VOLVER al menú
+5. FIN
+
+### Salidas
+
+- `racha_dormir` y `racha_ejercicio` - números enteros
+- `matriz_historial` - lista de listas, con horas de sueño
+  y minutos de ejercicio por sesión
+- `notas_historial` - lista de cadenas de texto
+- Rango actual - cadena de texto
+- Archivo `sesion_CODIGO.txt` con el usuario, las rachas,
+  la matriz y las notas
+
+---
